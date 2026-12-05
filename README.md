@@ -71,9 +71,7 @@ The data generation process includes:
 - Generating paid, denied, and pending claim statuses.
 - Creating authorization records based on procedure authorization requirements.
 - Generating payment amounts, outstanding balances, and recovery statuses.
-- Applying business rules to maintain consistency between claims, authorization, and payment records.
 
-A fixed random seed was used to support reproducible data generation.
 
 ### 2. Data Profiling & Quality Validation – Python
 
