@@ -26,7 +26,7 @@ The objective is to transform raw healthcare transaction data into meaningful bu
 | Tool | Application |
 |---|---|
 | Python (Pandas, NumPy) | Synthetic dataset generation, data profiling, and validation |
-| Microsoft SQL Server (T-SQL) | Data storage, relational analysis, and business queries |
+| Microsoft SQL Server (T-SQL) | Data storage, and business queries |
 | Power BI (DAX) | Data modeling, KPI development, and interactive dashboard creation |
 
 ## Dataset Overview
